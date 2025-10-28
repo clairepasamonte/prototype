@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candon City, Ilocos Sur</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #9f6666;
+      color: rgb(95, 5, 5);
+      height: 120px;
+      padding: 1rem;
+      text-align: left;
+      padding-left: 20%;
+    }
+    .header-content {
+      display: flex;
+      align-items: center;
+      padding-left: 20%;
+      height: 100%;
+    }
+
+    .logo {
+      width: 80px;              /* Adjust size as needed */
+      height: auto;
+      margin-right: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      line-height: 1.4;
+    }
+
+    .divider {
+      font-size: 1rem;
+      color: #640000;
+    }
+    .candonpic {
+      display: block;               /* Makes the image a block-level element */
+      margin-left: auto;            /* Auto margin on the left */
+      margin-right: auto; 
+      width: 100%;
+      max-width: 2200px;
+      height: 200px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .swatches {
+      display: flex;
+      justify-content: center;
+      gap: 70px;
+      padding: 20px 0;
+    }
+    .swatch {
+      width: 200px;
+      height: 200px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      overflow-y: auto;               /* Enables vertical scrolling */
+      text-align: center;
+      padding: 1rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      cursor: pointer;
+      background-color: #f8f9fa;      /* Optional: light background for readability */
+    }
+    .swatch::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .swatch::-webkit-scrollbar-thumb {
+      background-color: #6e3d3d;
+      border-radius: 3px;
+    }
+    .swatch:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+    .swatch img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 0.5rem;
+    }
+
+    .swatch p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #333;
+      font-weight: bold;
+    }
+    .gray { background-color: #888; }
+    .pink { background-color: #e8b4b8; }
+    .beige { background-color: #d9cbb2; }
+    .green { background-color: #c7e3c3; }
+    .blue { background-color: #b3d9e8; }
+
+    nav {
+      background-color: #8b2222;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #cd3232;
+    }
+    section {
+      padding: 2rem;
+    }
+    footer {
+      background-color: #640000;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      height: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="header-content">
+    <img src="logocandon.png" alt="Candon City Logo" class="logo">
+    <h1>
+      Candon City<br>
+      <span class="divider">-------------------------------------------------------------</span><br>
+      Ilocos Sur
+    </h1>
+  </div>
+</header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#sanggunian">Sangguniang Panglungsod</a>
+    <a href="#services">Online Services</a>
+    <a href="#tourism">Tourism</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container-fluid p-0">
+    <img src="candonpic.jpg" alt="Scenic View" class="candonpic">
+  </div>
+  <div class="swatches">
+  <div class="swatch gray">
+    <img src="beach.jpg" alt="Muno">
+    <p style="font-family: 'Times New Roman', Times, serif; font-size: medium; color: #640000;">
+      ikaw ang pagibig na hinintay puso ay nalumbay nang kay tagal ngunit ngayon naglaho na ikaw ikaw ang pagibig na binigay sa akin ng may kapal.
+    </p>
+  </div>
+  <div class="swatch pink">
+  <img src="plasa.jpg" alt="Online Services">
+  <p style="font-family: 'Times New Roman', Times, serif; font-size: medium; color: #640000;">
+    Online Services allow residents to access government forms, request documents, and submit applications directly from their devices. 
+    This includes business permits, civil registry, and more. Scroll to read additional details...
+  </p>
+  </div>
+  <div class="swatch beige">
+    <img src="resort.jpg" alt="Bilat">
+    <p style="font-family: 'Times New Roman', Times, serif; font-size: medium; color: #640000;">
+      Bilat burat bilat burat Bilat burat bilat burat Bilat burat bilat burat Bilat burat bilat burat 
+      Bilat burat bilat burat Bilat burat bilat burat Bilat burat bilat burat Bilat burat bilat burat
+    </p>
+  </div>
+  <div class="swatch green">
+    <img src="eco.jpg" alt="Bobo">
+    <p style="font-family: 'Times New Roman', Times, serif; font-size: medium; color: #640000;">
+      haoidha  aiofa pfieogfid adfayfuoghaioeu[g oieaoifhiuw0f o seuryf aioha;yaysuihsoifa heaeyufkjfaiotfspp9ergb  
+      st9w98yifhwreowyweitwhjhriowyqg  otywtiejewoiyalkfjsoityygdhfgaoe
+    </p>
+  </div>
+  <div class="swatch blue">
+    <img src="cityhall.jpg" alt="Burat">
+    <p style="font-family: 'Times New Roman', Times, serif; font-size: medium; color: #640000;">
+      Burat haoidha  aiofa pfieogfid adfayfuoghaioeu[g oieaoifhiuw0f o seuryf aioha;yaysuihsoifa heaeyufkjfaiotfspp9ergb  
+      st9w98yifhwreowyweitwhjhriowyqg  otywtiejewoiyalkfjsoityygdhfgaoe</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Candon City Government</p>
+  </footer>
+</body>
+</html>
